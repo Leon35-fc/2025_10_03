@@ -1,0 +1,183 @@
+/* Your styles here */
+
+/* IMPOSTAZIONI GENERALI */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: bold;
+  margin: 0.5em 0; /* 1em sopra e sotto, 0 dx e sx */
+}
+
+h1 {
+  font-size: 2em;
+}
+
+h2 {
+  font-size: 1.75em;
+}
+
+h3 {
+  font-size: 1.5em;
+}
+
+p {
+  margin: 0.25em 0;
+}
+
+ol,
+ul {
+  padding-left: 2em;
+}
+
+ul {
+  list-style-type: disc;
+}
+
+ol {
+  list-style-type: decimal;
+}
+
+table {
+  margin: 1em 0;
+}
+
+/* INIZIO SVOLGIMENTO*/
+
+/* FONT */
+
+/* HEADER */
+
+header div:nth-of-type(1){
+    text-align: left;
+    background-color: #222f3f;
+    padding: 1rem;
+}
+
+header image{
+    height: 61px;
+    weight: 85px;
+}
+
+header div:nth-of-type(2){
+    background-color: #364759;
+    padding: 0.5rem;
+}
+
+header ul{
+    list-style-type: none;
+}
+
+header li{
+    display: inline;
+    margin: 1em;
+}
+header a {
+    font-family: "Arial";
+    text-decoration: none;
+    color: white;
+}
+/* MAIN */
+
+main {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e9edee;
+    padding: 1rem;
+}
+
+main a{
+    text-decoration: none;
+}
+
+main > div:first-of-type{
+    padding: 0.5rem;
+    background-color: #f76500;
+    text-align: center;
+}
+
+main  > div:first-of-type p a{
+    color: white;
+}
+
+main div:nth-of-type(2){
+    background-image: url(../images/bg-image.png), url(../images/bg-img.png);
+    background-color: #306e63;
+    padding: 1rem;
+    text-align: center;
+    color: white;
+}
+
+main > div:nth-of-type(3){
+    margin: 1rem;
+    background-color: #ffffff;
+}
+
+main > div:nth-of-type(3) h4{
+    display: inline-block;
+    margin: 1em;
+}
+
+main div:nth-of-type(3) p, main div:nth-of-type(3) p a{
+    display: inline-block;
+    text-align: left;
+    font-weight: bold;
+    color: black;
+}
+
+main div:nth-of-type(3) div{
+    text-align:center;
+}
+
+main > div:nth-of-type(3) div > img{
+    display: inline;
+    margin: 1em, 100%;
+    border-radius: 10px;
+    box-shadow: 2px 2px 6px 2px rgba(0, 0, 0, 0.1);
+    height: 270px;
+    width: 190px;
+}
+
+main > div:nth-of-type(4) img, main > div:nth-of-type() img{
+    width: 50% ;
+    text-align: center;
+}
+
+.text-center{
+    text-align: center;
+    width: 100;
+}
+
+main>div:nth-of-type(4) p, main>div:nth-of-type(4) p a,main>div:nth-of-type(5) p, main>div:nth-of-type(5) p a{
+    display: inline-block;
+    text-align: center;
+    color: black;
+}
+
+/* ELEMENTI NEL MAIN - ARTICLE */
+
+/* TABELLE */
+
+/* FORM */
+
+/* ELEMENTI NELL' ASIDE */
+
+/* FOOTER */
+
+footer div:nth-of-type(1){
+    text-align: center;
+    background-color: #364759;
+    padding: 1rem;
+}
+footer a{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+footer div:nth-of-type(2){
+    text-align: center;
+    background-color: #222f3f;
+    padding: 1rem;
+}
